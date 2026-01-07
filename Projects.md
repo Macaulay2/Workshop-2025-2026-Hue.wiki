@@ -14,6 +14,8 @@ Group leaders can edit this wiki page to provide a description and background fo
 
 # Regularity-3 Edge Ideals
 
+[See here](https://github.com/Macaulay2/Workshop-2025-2026-Hue/tree/main/GraphRegularity)
+
 
 
 ***
