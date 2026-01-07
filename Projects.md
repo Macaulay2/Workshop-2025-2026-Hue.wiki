@@ -12,7 +12,7 @@ Group leaders can edit this wiki page to provide a description and background fo
 ***
 
 
-# SLPexpressions and Numerical Algebraic Geometry
+# Regularity-3 Edge Ideals
 
 
 
