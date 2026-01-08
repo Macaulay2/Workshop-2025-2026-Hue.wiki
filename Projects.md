@@ -17,7 +17,6 @@ Group leaders can edit this wiki page to provide a description and background fo
 [See here](https://github.com/Macaulay2/Workshop-2025-2026-Hue/tree/main/GraphRegularity)
 
 
-
 ***
 
 
@@ -27,13 +26,6 @@ Group leaders can edit this wiki page to provide a description and background fo
 
 ***
 
-
-
-# Examples of Hodge Ideals
-
-
-
-***
 
 
 
@@ -46,6 +38,6 @@ Group leaders can edit this wiki page to provide a description and background fo
 
 
 
-# Lie Algebras and Equivariant Betti Table Database
+# Equivariant Betti tables for varieties of binary forms
 
 
