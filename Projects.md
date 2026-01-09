@@ -14,6 +14,8 @@ Group leaders can edit this wiki page to provide a description and background fo
 
 # Regularity-3 Edge Ideals
 
+(Group members: Hailong Dao, TimDuff, Nguyễn Thu Trang, Jaewoo Jung, Đặng Thị Kiều Uyên, Le Na)
+
 This project was concerned with the following invariant of a finite, undirected graph $G$ with no isolated vertices: $`\alpha (G) = \displaystyle\frac{\# E (G)}{\tau (G)^2}.`$
 
 Here, $` \tau (G) `$ is the independence number of $G$. In terms of the edge ideal $`I_G`$ and its Alexander dual $`J_G`$,
