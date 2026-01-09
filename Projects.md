@@ -88,6 +88,10 @@ on a given face of the Kunz cone.
 
 # Equivariant Betti tables for varieties of binary forms
 
+Group:
+Michael Perlman
+Ethan Reed (Leader)
+
 This project is concerned with varieties of reducible binary forms. Such varieties are equivariant with respect to the special linear group SL_2. This group will write code to investigate the equivariant Betti table of these varieties, and store the data in a database for future researchers.
 
 
