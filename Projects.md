@@ -14,8 +14,12 @@ Group leaders can edit this wiki page to provide a description and background fo
 
 # Regularity-3 Edge Ideals
 
-[See here](https://github.com/Macaulay2/Workshop-2025-2026-Hue/tree/main/GraphRegularity)
+This project was concerned with the following invariant of a finite, undirected graph $G$ with no isolated vertices
+$`\alpha (G) = \displaystyle\frac{\# E (G)}{\tau (G)^2},`$
+where $` \tau (G) `$ is the independence number. In terms of the edge ideal $`I_G`$ and its Alexander dual $`J_G`$, we have $$\alpha (G) = \displaystyle\frac{\deg (J_G)}{(i_1 (G))^{\text{codim} (J_G)}} $$, where $`i_1 (G)`$ denotes the initial degree of $`J_G`$.
+We are interested in the graphs which extremize $\alpha (G)$ subject to the constraint that the Castelnuovo-Mumford regularity of $I_G$ is fixed. The case where $I_G$ has regularity $2$ is solved by celebrated theorem of Fröberg. Our experiments conducted this week led to conjectural descriptions of the minimizing and maximizing graphs in the next interesting case, where $I_G$ has regularity $3.$
 
+[See here for the first version of the "GraphRegularity" package developed during this workshop.](https://github.com/Macaulay2/Workshop-2025-2026-Hue/tree/main/GraphRegularity)
 
 ***
 
