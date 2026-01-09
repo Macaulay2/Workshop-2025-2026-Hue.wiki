@@ -40,4 +40,6 @@ Group leaders can edit this wiki page to provide a description and background fo
 
 # Equivariant Betti tables for varieties of binary forms
 
+This project is concerned with varieties of reducible binary forms. Such varieties are equivariant with respect to the special linear group SL_2. This group will write code to investigate the equivariant Betti table of these varieties, and store the data in a database for future researchers.
+
 
