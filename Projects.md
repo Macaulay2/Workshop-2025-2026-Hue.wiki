@@ -18,7 +18,7 @@ Group leaders can edit this wiki page to provide a description and background fo
 
 This project was concerned with the following invariant of a finite, undirected graph $G$ with no isolated vertices: $`\alpha (G) = \displaystyle\frac{\# E (G)}{\tau (G)^2}.`$
 
-Here, $` \tau (G) `$ is the independence number of $G$. In terms of the edge ideal $`I_G`$ and its Alexander dual $`J_G`$,
+Here, $` \tau (G) `$ is the minimum vertex cover number of $G$. In terms of the edge ideal $`I_G`$ and its Alexander dual $`J_G`$,
 
 $$\alpha (G) = \displaystyle\frac{\deg (J_G)}{(i_1 (G))^{\text{codim} (J_G)}} $$, 
 
