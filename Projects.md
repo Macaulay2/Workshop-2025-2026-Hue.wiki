@@ -30,9 +30,47 @@ We are interested in the graphs which extremize $\alpha (G)$ subject to the cons
 ***
 
 
-# Finding numerical semigroups with interesting free resolutions
+# Weierstrass points and semigroups 
+
+Group:
+Biplab Dawn
+David Eisenbud (Leader)
+Sarah El Boustany
+Olga Garkusha
+Saeeda Isidro
+Parian Kherzerlov
+Hoang Hujen Trang
+
+We studied numerical semigroups, with the goal of finding more semigroups
+that are NOT Weierstrass semigroups by the new criterion of Eisenbud and Schreyer,
+in that they are "degree-special". These are 4-generator semigroups whose
+semigroup ideal has a graded free resolution of a very special form,
+which is tested by code in the package "AIWeierstrass" written by Eisenbud and Schreyer.
+
+First we spent some time making experiments using M2, and found several new examples, including
+several new sequences generalizing the one found by Eisenbud and Schreyer, which fill in
+some of the gaps in the list of previously known genera of degree-special semigroups.
+
+Then we turned to more theory, and discussed the Kunz cone of semigroups. Using the
+Polyhedra package we were able to compute families of semigroups of given genus, and
+the same techniques will enable the computation of such families restricted to lie
+on a given face of the Kunz cone.
 
 
+
+
+
+***
+
+
+
+
+# Labelled chain complexes
+
+
+
+
+***
 
 ***
 
